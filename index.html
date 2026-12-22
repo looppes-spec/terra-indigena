@@ -2,6 +2,12 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8"><meta name="description" content="Terra Indígena - Alquimia da Floresta. Rapé Indígena, Mulateiro, Murici, Samaúma, Tsunu, Cumaru, Paricá, Alecrim, Cacau e Menta. Ayahuasca em Brasília.">
+<meta property="og:title" content="Terra Indígena | Alquimia da Floresta & Medicinas Sagradas">
+<meta property="og:description" content="Rapé indígena de feitio tradicional, medicinas da floresta e as cerimônias do Instituto Xamânico Céu Caminho de Luz, em Brasília.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://terraindigena.com.br/">
+<meta property="og:image" content="https://terraindigena.com.br/capa-compartilhamento.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="keywords" content="Rapé Indígena, Mulateiro, Murici, Samaúma, Tsunu, Cumaru, Paricá, Alecrim, Cacau, Menta, Alquimia da Floresta, Terra Indígena, Vivência Xamânica Brasília, Medicinas Sagradas, Rapé  Indígena em Brasília">
 <meta name="author" content="Danilo Lopes">
 
@@ -9,7 +15,6 @@
 
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terra Indígena | Alquimia da Floresta</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
@@ -102,22 +107,6 @@
         .whatsapp-float { position: fixed; width: 60px; height: 60px; bottom: 40px; right: 40px; background-color: #25d366; color: #FFF; border-radius: 50px; text-align: center; font-size: 30px; box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3); z-index: 10000; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: all 0.3s ease; }
         .whatsapp-float:hover { background-color: #20ba5a; transform: scale(1.1); }
 
-        .modal-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 11000; overflow-y: auto; }
-        .modal-content { background: var(--preto-suave); max-width: 550px; margin: 50px auto; padding: 40px; border: 1px solid var(--ouro); border-radius: 10px; position: relative; text-align: center; }
-        .close-modal { position: absolute; top: 15px; right: 20px; font-size: 30px; color: var(--ouro); cursor: pointer; }
-        .modal-content h2 { font-family: 'Playfair Display', serif; color: var(--ouro); margin-bottom: 5px; }
-        .modal-product-detail { display: block; color: var(--seda); font-size: 0.9rem; margin-bottom: 25px; opacity: 0.8; letter-spacing: 1px; }
-
-        .form-group { text-align: left; margin-bottom: 15px; }
-        .form-group label { display: block; font-size: 0.8rem; margin-bottom: 5px; color: var(--ouro); }
-        .form-group input { width: 100%; padding: 10px; background: var(--musgo); border: 1px solid rgba(212, 175, 55, 0.3); color: #fff; border-radius: 4px; }
-        
-        .modal-whatsapp-link { display: flex; align-items: center; justify-content: center; gap: 8px; color: #25d366; text-decoration: none; font-size: 0.85rem; margin-bottom: 20px; transition: 0.3s; }
-        .modal-whatsapp-link:hover { opacity: 0.8; text-decoration: underline; }
-
-        .checkout-footer { margin-top: 30px; border-top: 1px solid rgba(212, 175, 55, 0.2); padding-top: 20px; }
-        .price-total { font-size: 1.5rem; color: var(--ouro); margin-bottom: 20px; }
-
         @media (max-width: 768px) {
             nav { padding: 20px 20px; flex-direction: column; gap: 15px; position: relative; }
             .nav-left { flex-direction: column; gap: 10px; }
@@ -125,7 +114,6 @@
             .hero-content h1 { font-size: 2.3rem; }
             .hero-content p { font-size: 1rem; }
             .whatsapp-float { bottom: 20px; right: 20px; width: 50px; height: 50px; font-size: 25px; }
-            .modal-content { margin: 10px; padding: 20px; }
         }
     </style>
 </head>
@@ -136,7 +124,7 @@
             <a href="#" class="logo">TERRA INDÍGENA</a>
             <div class="social-links">
                 <a href="https://www.instagram.com/portalrape" target="_blank"><i class="fab fa-instagram"></i></a>
-                <a href="https://chat.whatsapp.com/Hm1rBbFbKeW9AhG1DVztdP" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://chat.whatsapp.com/FhRoUDUTkGk7bSF1auNb9M" target="_blank"><i class="fab fa-whatsapp"></i></a>
                 <a href="http://t.me/medicinaancestral" target="_blank"><i class="fab fa-telegram"></i></a>
                 <a href="https://www.youtube.com/channel/UCjOu43TCZGeUUtOsQfWkagQ" target="_blank"><i class="fab fa-youtube"></i></a>
                 <a href="https://www.facebook.com/share/18ac6P785z/" target="_blank"><i class="fab fa-facebook"></i></a>
@@ -151,14 +139,15 @@
     </nav>
 
     <section class="hero">
-        <video class="hero-video" autoplay muted loop playsinline>
-            <source src="https://videos.pexels.com/video-files/4321731/4321731-hd_1920_1080_25fps.mp4" type="video/mp4">
+        <video class="hero-video" autoplay muted loop playsinline poster="capa-video.jpg">
+            <source src="video-fundo.mp4" type="video/mp4">
             Seu navegador não suporta vídeos.
         </video>
         <div class="hero-overlay"></div>
         <div class="hero-content">
             <h1>TERRA INDÍGENA</h1>
             <p>Portal de Conexão com os Saberes Ancestrais e a Alquimia da Floresta</p>
+            <a href="#medicinas" class="btn">Ver as Medicinas</a>
         </div>
     </section>
 
@@ -166,7 +155,7 @@
         <div class="option-box" id="estudar">
             <h2>Estudar</h2>
             <p>Mergulhe na Alquimia da Floresta. Cursos e saberes ancestrais para despertar sua medicina interna.</p>
-            <a href="https://go.hotmart.com/P105696878U?dp=1" class="btn" target="_blank">Saiba Mais</a>
+            <a href="https://muse.ai/s/biblioteca-caminho-de-luz-wxm6xmxhfxtxbzxhxm/QywTIeVFaaC2bxcCg_baGmSi9mviEfvC4bjX7FY1s-8" class="btn" target="_blank">Saiba Mais</a>
         </div>
         <div class="option-box" id="conectar">
             <h2>Conectar</h2>
@@ -175,50 +164,51 @@
         </div>
     </section>
 
+    <div style="text-align:center; padding:14px 16px; border-top:1px solid rgba(212,175,55,.35); border-bottom:1px solid rgba(212,175,55,.35); color:#D4AF37; font-family:'Poppins',sans-serif; letter-spacing:2px; font-size:.8rem; text-transform:uppercase;">Feitio tradicional &nbsp;·&nbsp; Envio para todo o Brasil</div>
     <section class="medicinas-section" id="medicinas">
         <h2 class="medicinas-title">Alquimia da Floresta</h2>
         <div class="medicinas-grid">
-            <div class="medicina-card" onclick="abrirPagamento('Mulateiro')">
+            <div class="medicina-card" onclick="window.location.href='carrinho.html?variedade=Mulateiro'">
                 <i class="fas fa-tree"></i>
                 <h3>Mulateiro</h3>
                 <p>A força da árvore da juventude. Traz renovação espiritual, firmeza e profunda conexão com o tempo da floresta.</p>
             </div>
-            <div class="medicina-card" onclick="abrirPagamento('Murici')">
+            <div class="medicina-card" onclick="window.location.href='carrinho.html?variedade=Murici'">
                 <i class="fas fa-seedling"></i>
                 <h3>Murici</h3>
                 <p>Medicina de forte ancoragem e presença. Atua limpando as energias acumuladas no campo físico e sutil.</p>
             </div>
-            <div class="medicina-card" onclick="abrirPagamento('Samaúma')">
+            <div class="medicina-card" onclick="window.location.href='carrinho.html?variedade=Samaúma'">
                 <i class="fas fa-gavel"></i>
                 <h3>Samaúma</h3>
                 <p>A rainha da floresta. Conecta diretamente com o Grande Espírito, trazendo proteção divina e expansão da consciência.</p>
             </div>
-            <div class="medicina-card" onclick="abrirPagamento('Tsunu')">
+            <div class="medicina-card" onclick="window.location.href='carrinho.html?variedade=Tsunu'">
                 <i class="fas fa-shield-alt"></i>
                 <h3>Tsunu</h3>
                 <p>Uma das cinzas mais tradicionais. Oferece alta clareza mental, equilíbrio, foco e uma limpeza energética profunda.</p>
             </div>
-            <div class="medicina-card" onclick="abrirPagamento('Cumaru')">
+            <div class="medicina-card" onclick="window.location.href='carrinho.html?variedade=Cumaru'">
                 <i class="fas fa-gem"></i>
                 <h3>Cumaru</h3>
                 <p>Ancoragem extrema. Indicado para momentos de dispersão, trazendo o ser de volta para o seu centro e eixo de poder.</p>
             </div>
-            <div class="medicina-card" onclick="abrirPagamento('Paricá')">
+            <div class="medicina-card" onclick="window.location.href='carrinho.html?variedade=Paricá'">
                 <i class="fas fa-wind"></i>
                 <h3>Paricá</h3>
                 <p>Abertura do terceiro olho e do campo perceptivo. Traz visões claras, insights espirituais e desobstrução das vias.</p>
             </div>
-            <div class="medicina-card" onclick="abrirPagamento('Alecrim')">
+            <div class="medicina-card" onclick="window.location.href='carrinho.html?variedade=Alecrim'">
                 <i class="fas fa-spa"></i>
                 <h3>Alecrim</h3>
                 <p>A medicina da alegria e da vitalidade. Clarea os pensamentos, afasta a negatividade e eleva o ânimo sutil do ser.</p>
             </div>
-            <div class="medicina-card" onclick="abrirPagamento('Cacau')">
+            <div class="medicina-card" onclick="window.location.href='carrinho.html?variedade=Cacau'">
                 <i class="fas fa-fire"></i>
                 <h3>Cacau</h3>
                 <p>Alquimia do coração. Expande a energia do amor amoroso, acolhimento, introspecção afetuosa e cura emocional.</p>
             </div>
-            <div class="medicina-card" onclick="abrirPagamento('Menta')">
+            <div class="medicina-card" onclick="window.location.href='carrinho.html?variedade=Menta'">
                 <i class="fas fa-snowflake"></i>
                 <h3>Menta</h3>
                 <p>O sopro da refrescância e da purificação. Limpa as vias respiratórias, traz leveza ao espírito e acalma a mente.</p>
@@ -233,8 +223,8 @@
             <p>O <strong>Terra Indígena</strong> nasceu da missão de valorizar e honrar a sabedoria dos povos originários, construindo uma ponte ética, segura e respeitosa entre a floresta e a cidade.</p>
             <p>Nosso trabalho é dedicado à distribuição consciente de medicinas tradicionais e à promoção do conhecimento por meio do curso <em>Alquimia da Floresta</em>. Com logística própria em Planaltina, atuamos para garantir a qualidade dos produtos, o respeito aos produtores e uma experiência responsável para todos que buscam essa conexão com os saberes ancestrais.</p>
             <div>
-                <a href="https://g.page/r/Cd0AK8jvGyl8EAE" target="_blank" class="badge">🌿 Ética</a>
-                <a href="https://g.page/r/Cd0AK8jvGyl8EAE" target="_blank" class="badge">🤝 Ancestralidade</a>
+                <a href="etica.html" class="badge">🌿 Ética</a>
+                <a href="ancestralidade.html" class="badge">🤝 Ancestralidade</a>
                 <a href="https://g.page/r/Cd0AK8jvGyl8EAE" target="_blank" class="badge">📍 Planaltina</a>
             </div>
         </div>
@@ -243,16 +233,28 @@
     <section class="faq-section" id="faq">
         <h2 class="medicinas-title" style="font-size: 2rem;">Perguntas Frequentes</h2>
         <div class="faq-item">
+            <button class="faq-question">Como faço para comprar? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer"><p>É simples: toque no cartão da variedade que você quer e você vai para a nossa página de compra. Lá, escolha os tamanhos e as quantidades, preencha seus dados e toque em "Enviar pedido" — o pedido chega pronto no nosso WhatsApp. Aí confirmamos com você o pagamento via Pix e o frete, e preparamos tudo com carinho.</p></div>
+        </div>
+        <div class="faq-item">
             <button class="faq-question">Como funcionam as entregas? <i class="fas fa-chevron-down"></i></button>
-            <div class="faq-answer"><p>Enviamos para todo o Brasil via Correios. Em Brasília temos logística própria para agilizar seu recebimento.</p></div>
+            <div class="faq-answer"><p>Enviamos para todo o Brasil via Correios — para fora do DF, o pedido mínimo é de 120g. Em Brasília e no entorno, a entrega é por moto ou Uber. O valor do frete é somado ao pedido e confirmado com você no atendimento pelo WhatsApp, antes do pagamento.</p></div>
         </div>
         <div class="faq-item">
             <button class="faq-question">Quais as formas de pagamento? <i class="fas fa-chevron-down"></i></button>
-            <div class="faq-answer"><p>Aceitamos Pix e Cartão via Mercado Pago. O processo é seguro e garante a proteção da sua compra.</p></div>
+            <div class="faq-answer"><p>O pagamento é feito via Pix, combinado com calma no nosso atendimento pelo WhatsApp logo após o envio do pedido. Assim você fala direto com a gente, confirma todos os detalhes e só então realiza o pagamento, com segurança.</p></div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question">Vocês têm programa de fidelidade? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer"><p>Temos o Programa de Pontos: a cada R$ 1 em compras, você ganha 1 ponto. Juntando 500 pontos, você troca por um tubo de rapé de presente. Para se cadastrar, consultar seu saldo ou resgatar seu prêmio, é só chamar no nosso WhatsApp oficial.</p></div>
         </div>
         <div class="faq-item">
             <button class="faq-question">Sobre o curso Alquimia da Floresta <i class="fas fa-chevron-down"></i></button>
-            <div class="faq-answer"><p>É um curso digital focado no despertar da medicina interna e no estudo das medicinas ancestrais, disponível na plataforma Hotmart.</p></div>
+            <div class="faq-answer"><p>É um curso digital focado no despertar da medicina interna e no estudo das medicinas ancestrais. Você encontra esse e os outros cursos do Instituto na nossa <a href="https://muse.ai/s/biblioteca-caminho-de-luz-wxm6xmxhfxtxbzxhxm/QywTIeVFaaC2bxcCg_baGmSi9mviEfvC4bjX7FY1s-8" target="_blank" style="color:#D4AF37;">Biblioteca Caminho de Luz</a>.</p></div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question">Quero participar de uma cerimônia. Como faço? <i class="fas fa-chevron-down"></i></button>
+            <div class="faq-answer"><p>As cerimônias do Instituto Xamânico Céu Caminho de Luz acontecem todos os sábados, em Planaltina/DF, e são conduzidas com respeito e tradição desde 2010. Para participar, chame no nosso WhatsApp: por lá você agenda sua vivência e recebe todas as orientações de preparo.</p></div>
         </div>
     </section>
 
@@ -271,7 +273,7 @@
     <footer>
         <div class="footer-socials">
             <a href="https://www.instagram.com/portalrape" target="_blank"><i class="fab fa-instagram"></i></a>
-            <a href="https://chat.whatsapp.com/Hm1rBbFbKeW9AhG1DVztdP" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://chat.whatsapp.com/FhRoUDUTkGk7bSF1auNb9M" target="_blank"><i class="fab fa-whatsapp"></i></a>
             <a href="http://t.me/medicinaancestral" target="_blank"><i class="fab fa-telegram"></i></a>
             <a href="https://www.youtube.com/channel/UCjOu43TCZGeUUtOsQfWkagQ" target="_blank"><i class="fab fa-youtube"></i></a>
             <a href="https://www.facebook.com/share/18ac6P785z/" target="_blank"><i class="fab fa-facebook"></i></a>
@@ -283,105 +285,7 @@
         <i class="fab fa-whatsapp"></i>
     </a>
 
-    <form id="emailForm" action="https://formsubmit.co/aldeiadocaminhovermelho@gmail.com" method="POST" target="hidden_iframe">
-        <input type="hidden" name="Nome" id="mail_nome">
-        <input type="hidden" name="WhatsApp" id="mail_whatsapp"> 
-        <input type="hidden" name="CEP" id="mail_cep">
-        <input type="hidden" name="UF" id="mail_uf">
-        <input type="hidden" name="Endereco" id="mail_end">
-        <input type="hidden" name="Produto" id="mail_prod">
-        <input type="hidden" name="_captcha" value="false">
-    </form>
-    <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
-
-    <div id="pagamentoModal" class="modal-overlay">
-        <div class="modal-content">
-            <span class="close-modal" onclick="fecharPagamento()">&times;</span>
-            <h2 id="medicinaNome">Finalizar Pedido</h2>
-            <span class="modal-product-detail">Rapé Indígena - 30g</span>
-            
-            <a href="https://wa.me/5561995058835" target="_blank" class="modal-whatsapp-link">
-                <i class="fab fa-whatsapp"></i> Dúvidas no preenchimento? Fale conosco
-            </a>
-
-            <div class="form-group">
-                <label>Nome Completo</label>
-                <input type="text" id="cli_nome" placeholder="Seu nome">
-            </div>
-
-            <div class="form-group">
-                <label>Número de Contato (WhatsApp)</label>
-                <input type="text" id="cli_whatsapp" placeholder="(00) 00000-0000">
-            </div>
-
-            <div style="display: flex; gap: 10px;">
-                <div class="form-group" style="flex: 2;">
-                    <label>CEP</label>
-                    <input type="text" id="cli_cep" placeholder="00000-000">
-                </div>
-                <div class="form-group" style="flex: 1;">
-                    <label>UF</label>
-                    <input type="text" id="cli_uf" placeholder="Ex: DF">
-                </div>
-            </div>
-            <div class="form-group">
-                <label>Endereço e Número</label>
-                <input type="text" id="cli_end" placeholder="Rua, quadra, lote...">
-            </div>
-
-            <div class="checkout-footer">
-                <div class="price-total">Total: <strong>R$ 70,00</strong></div>
-                <button onclick="processarPedido()" class="btn" style="width: 100%; text-transform: uppercase;">PAGAR E IDENTIFICAR PRODUTO</button>
-            </div>
-        </div>
-    </div>
-
     <script>
-        let produtoSelecionado = "";
-
-        function abrirPagamento(nome) {
-            produtoSelecionado = nome;
-            document.getElementById('medicinaNome').innerText = "Adquirir " + nome;
-            document.getElementById('pagamentoModal').style.display = 'block';
-            document.body.style.overflow = 'hidden'; 
-        }
-
-        function fecharPagamento() {
-            document.getElementById('pagamentoModal').style.display = 'none';
-            document.body.style.overflow = 'auto'; 
-        }
-
-        function processarPedido() {
-            const nome = document.getElementById('cli_nome').value;
-            const whatsapp = document.getElementById('cli_whatsapp').value;
-            const cep = document.getElementById('cli_cep').value;
-            const uf = document.getElementById('cli_uf').value;
-            const endereco = document.getElementById('cli_end').value;
-            
-            if(!nome || !whatsapp || !cep || !uf || !endereco) {
-                alert("Por favor, preencha todos os campos.");
-                return;
-            }
-
-            // Preencher formulário de e-mail
-            document.getElementById('mail_nome').value = nome;
-            document.getElementById('mail_whatsapp').value = whatsapp;
-            document.getElementById('mail_cep').value = cep;
-            document.getElementById('mail_uf').value = uf;
-            document.getElementById('mail_end').value = endereco;
-            document.getElementById('mail_prod').value = produtoSelecionado;
-            
-            // Enviar e-mail em background
-            document.getElementById('emailForm').submit();
-
-            // REDIRECIONAMENTO: Substitua o link abaixo pelo seu link ATIVO do Mercado Pago
-            setTimeout(function() {
-                // Cole o link novo entre as aspas abaixo
-                window.open("https://mpago.la/32U1fTM", "_blank");
-                fecharPagamento(); 
-            }, 500);
-        }
-
         // FAQ Toggle
         document.querySelectorAll('.faq-question').forEach(button => {
             button.addEventListener('click', () => {
@@ -389,12 +293,6 @@
                 item.classList.toggle('active');
             });
         });
-
-        // Fechar modal ao clicar fora
-        window.onclick = function(event) {
-            var modal = document.getElementById('pagamentoModal');
-            if (event.target == modal) fecharPagamento();
-        }
     </script>
 </body>
 </html>

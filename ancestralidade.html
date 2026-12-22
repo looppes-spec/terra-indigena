@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ancestralidade - Terra Indígena. A raiz que sustenta o caminho: saberes de geração em geração, árvores mestras e a roda do Caminho de Luz.">
+    <title>Ancestralidade — Terra Indígena</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --musgo: #0D110F;
+            --ouro: #D4AF37;
+            --seda: #C0C0C0;
+            --preto-suave: #1a1d1b;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--musgo);
+            color: var(--seda);
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+
+        nav {
+            position: fixed;
+            top: 0; width: 100%; padding: 20px 50px;
+            display: flex; justify-content: space-between; align-items: center;
+            background: rgba(13, 17, 15, 0.85); backdrop-filter: blur(10px);
+            z-index: 1000; border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .nav-left { display: flex; align-items: center; gap: 20px; }
+        .logo { font-family: 'Playfair Display', serif; color: var(--ouro); font-size: 1.5rem; text-decoration: none; letter-spacing: 2px; }
+        .social-links { display: flex; gap: 15px; }
+        .social-links a { color: var(--ouro); font-size: 1.2rem; transition: 0.3s; }
+        .social-links a:hover { color: var(--seda); transform: translateY(-3px); }
+        .nav-links { display: flex; gap: 25px; }
+        .nav-links a { color: var(--seda); text-decoration: none; font-size: 0.9rem; text-transform: uppercase; transition: 0.3s; }
+        .nav-links a:hover { color: var(--ouro); }
+
+        .btn { display: inline-block; margin-top: 20px; padding: 12px 40px; border: 1px solid var(--ouro); color: var(--ouro); background: transparent; text-decoration: none; text-transform: uppercase; letter-spacing: 2px; transition: 0.3s; cursor: pointer; font-family: 'Poppins', sans-serif; font-size: 1rem; }
+        .btn:hover { background: var(--ouro); color: var(--musgo); }
+
+        footer { padding: 60px 40px; text-align: center; border-top: 1px solid rgba(212, 175, 55, 0.1); background-color: var(--musgo); }
+        .footer-socials { margin-bottom: 20px; display: flex; justify-content: center; gap: 20px; }
+        .footer-socials a { color: var(--ouro); font-size: 1.5rem; transition: 0.3s; }
+        .footer-socials a:hover { color: var(--seda); transform: scale(1.2); }
+        .copyright { font-size: 0.8rem; letter-spacing: 2px; color: #666; }
+
+        .whatsapp-float { position: fixed; width: 60px; height: 60px; bottom: 40px; right: 40px; background-color: #25d366; color: #FFF; border-radius: 50px; text-align: center; font-size: 30px; box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3); z-index: 10000; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: all 0.3s ease; }
+        .whatsapp-float:hover { background-color: #20ba5a; transform: scale(1.1); }
+
+        /* ===== Página de conteúdo ===== */
+        .pagina-wrap { max-width: 760px; margin: 0 auto; padding: 130px 20px 80px; }
+        .voltar { display: inline-block; color: var(--ouro); text-decoration: none; font-size: 0.9rem; letter-spacing: 1px; margin-bottom: 25px; transition: 0.3s; }
+        .voltar:hover { color: var(--seda); }
+        .pagina-titulo { font-family: 'Playfair Display', serif; color: var(--ouro); font-size: 2.6rem; text-align: center; margin-bottom: 5px; letter-spacing: 1px; }
+        .pagina-subtitulo { display: block; text-align: center; color: var(--seda); font-size: 0.95rem; margin-bottom: 40px; opacity: 0.8; letter-spacing: 1px; font-style: italic; }
+        .pagina-intro { line-height: 1.8; font-size: 1.05rem; color: #d1d1d1; margin-bottom: 40px; text-align: center; }
+        .bloco { margin-bottom: 35px; }
+        .bloco h2 { font-family: 'Playfair Display', serif; color: var(--ouro); font-size: 1.4rem; margin-bottom: 12px; letter-spacing: 1px; }
+        .bloco p { line-height: 1.8; color: #d1d1d1; font-size: 1rem; }
+        .pagina-convite { text-align: center; margin-top: 50px; border-top: 1px solid rgba(212, 175, 55, 0.2); padding-top: 35px; }
+
+        @media (max-width: 768px) {
+            nav { padding: 20px 20px; flex-direction: column; gap: 15px; position: relative; }
+            .nav-left { flex-direction: column; gap: 10px; }
+            .nav-links { gap: 15px; }
+            .whatsapp-float { bottom: 20px; right: 20px; width: 50px; height: 50px; font-size: 25px; }
+            .pagina-wrap { padding-top: 30px; }
+            .pagina-titulo { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-left">
+            <a href="index.html" class="logo">TERRA INDÍGENA</a>
+            <div class="social-links">
+                <a href="https://www.instagram.com/portalrape" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://chat.whatsapp.com/FhRoUDUTkGk7bSF1auNb9M" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="http://t.me/medicinaancestral" target="_blank"><i class="fab fa-telegram"></i></a>
+                <a href="https://www.youtube.com/channel/UCjOu43TCZGeUUtOsQfWkagQ" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.facebook.com/share/18ac6P785z/" target="_blank"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Início</a>
+            <a href="index.html#sobre">Sobre</a>
+            <a href="index.html#medicinas">Medicinas</a>
+            <a href="index.html#conectar">Conectar</a>
+        </div>
+    </nav>
+
+    <main class="pagina-wrap">
+        <a class="voltar" href="index.html">&#8592; Voltar</a>
+
+        <h1 class="pagina-titulo">Ancestralidade</h1>
+        <span class="pagina-subtitulo">A raiz que sustenta o caminho</span>
+
+        <p class="pagina-intro">Antes de nós, muitos vieram. A ancestralidade é o fio que liga quem somos hoje aos saberes que atravessaram gerações — e é sobre essa raiz funda que o nosso caminho se levanta e se sustenta.</p>
+
+        <div class="bloco">
+            <h2>Saberes que vêm de longe</h2>
+            <p>Os conhecimentos das medicinas da floresta não nasceram ontem: foram passados de geração em geração pelos povos da floresta, guardados na memória, no canto e na prática de quem vive junto à mata. Receber esse saber é receber uma herança — e herança se cuida.</p>
+        </div>
+
+        <div class="bloco">
+            <h2>As árvores mestras</h2>
+            <p>Cada variedade de rapé carrega a força e o ensinamento de uma árvore mestra. A Samaúma, rainha da floresta, que se levanta acima de todas; o Tsunu, de uma das cinzas mais tradicionais; o Cumaru e o Mulateiro, cada um com a sua presença e a sua lição. Conhecer a árvore é conhecer a medicina.</p>
+        </div>
+
+        <div class="bloco">
+            <h2>Honrar quem veio antes</h2>
+            <p>Ancestralidade não é um passado distante: é memória viva. Honrar quem veio antes é caminhar com gratidão, lembrando que cada passo nosso continua uma história que não começou em nós — e que seguirá depois de nós.</p>
+        </div>
+
+        <div class="bloco">
+            <h2>A roda de hoje</h2>
+            <p>Quando nos reunimos em cerimônia, aos sábados, no Instituto Xamânico Céu Caminho de Luz, em Planaltina, esse fio se faz presente: a roda de hoje se senta sobre a roda de ontem. Desde 2010, o Caminho de Luz mantém acesa essa chama, com ayahuasca, rapé e sananga.</p>
+        </div>
+
+        <div class="bloco">
+            <h2>Raiz e caminho</h2>
+            <p>Quem conhece a própria raiz, caminha com firmeza. Que a ancestralidade seja, para você também, um lugar de força, de memória e de pertencimento.</p>
+        </div>
+
+        <div class="pagina-convite">
+            <p style="line-height: 1.8; color: #d1d1d1;">Venha conhecer o nosso trabalho e fazer parte dessa roda.</p>
+            <a href="index.html" class="btn">Conhecer nosso trabalho</a>
+            <a href="https://wa.me/5561995058835" target="_blank" class="btn">Falar conosco</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-socials">
+            <a href="https://www.instagram.com/portalrape" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://chat.whatsapp.com/FhRoUDUTkGk7bSF1auNb9M" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="http://t.me/medicinaancestral" target="_blank"><i class="fab fa-telegram"></i></a>
+            <a href="https://www.youtube.com/channel/UCjOu43TCZGeUUtOsQfWkagQ" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.facebook.com/share/18ac6P785z/" target="_blank"><i class="fab fa-facebook"></i></a>
+        </div>
+        <p class="copyright">&copy; 2026 CAMINHO DE LUZ - O PORTAL DA ALQUIMIA</p>
+    </footer>
+
+    <a href="https://wa.me/5561995058835" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
